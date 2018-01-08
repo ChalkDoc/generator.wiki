@@ -1,5 +1,5 @@
 Methods in [equation.component.ts](https://github.com/ChalkDoc/generator/blob/master/src/app/equation/equation.component.ts)
-1. [switchParameterToSolve()](https://github.com/ChalkDoc/generator/blob/master/src/app/equation/equation.component.ts)
-1. [onSubmit()](https://github.com/ChalkDoc/generator/blob/master/src/app/equation/equation.component.ts)
-1. [output()](https://github.com/ChalkDoc/generator/blob/master/src/app/equation/equation.component.ts)
+1. [switchParameterToSolve()](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/equation/equation.component.ts#L113-L123)
+1. [onSubmit()](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/equation/equation.component.ts#L93-L111)
+1. [output()](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/equation/equation.component.ts#L75-L91)
 1. [findRange](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L18-L22)
