@@ -26,4 +26,8 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [simplifyEquation(equation: string, variableToSolve: string)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L194-L197)
 
+1. [splicePermutationSetRandomly(permutationsList: any[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L244-L248)
+
+
+
 
