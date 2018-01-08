@@ -12,6 +12,8 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [compareResultWithUserSpecification(values: any[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L199-L236)
 
+1. [containsImaginary(input: string)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L267-L273)
+
 1. [createVariableObject(randomSet: number[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L121-L128)
 
 1. [findRange(max: number, min: number, decPoint: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L18-L22)
@@ -32,5 +34,5 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [toArray(obj)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L251-L256)
 
-[containsImaginary(input: string)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L267-L273)
+
 
