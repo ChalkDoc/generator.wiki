@@ -10,7 +10,7 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [calculateTotalPermutations(parameters: Variable[], numOfVars: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L26-L37)
 
-[compareResultWithUserSpecification(values: any[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L199-L236)
+1. [compareResultWithUserSpecification(values: any[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L199-L236)
 
 1. [createVariableObject(randomSet: number[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L121-L128)
 
