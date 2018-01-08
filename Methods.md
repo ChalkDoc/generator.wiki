@@ -13,3 +13,5 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 1. [incrementElement(decPoint: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L63-L67)
 
 1. [generatePermutations(parametersArray: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L71-L119)
+
+1. [createVariableObject(randomSet: number[], variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L121-L128)
