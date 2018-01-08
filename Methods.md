@@ -6,4 +6,4 @@ Methods in [equation.component.ts](https://github.com/ChalkDoc/generator/blob/ma
 Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L14)
 
 1. [findRange(max: number, min: number, decPoint: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L18-L22)
-1. [calculateTotalPermutations(parameters: Variable[], numOfVars: number)]()
+1. [calculateTotalPermutations(parameters: Variable[], numOfVars: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L26-L37)
