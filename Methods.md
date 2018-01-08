@@ -22,6 +22,8 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [generatePermutations(parametersArray: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L71-L119)
 
+1. [generateValidVariableCombination(variables: Variable[], numberOfProblems: number, equation: string)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L285-L326)
+
 1. [getRandomIntInclusive(min: number, max: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L238-L242)
 
 1. [incrementElement(decPoint: number)](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L63-L67)
