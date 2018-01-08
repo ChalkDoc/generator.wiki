@@ -23,4 +23,4 @@ Methods in [generator.service.ts](https://github.com/ChalkDoc/generator/blob/090
 
 1. [setArrayValuesToTemp(numOfVars: number, temp: number[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L40-L48)
 
-1. [solveForVariable(randomSet: number[], simplifiedEquation: string, variables: Variable[])]()
+1. [solveForVariable(randomSet: number[], simplifiedEquation: string, variables: Variable[])](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L155-L191)
