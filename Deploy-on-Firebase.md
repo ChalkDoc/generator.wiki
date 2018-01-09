@@ -7,4 +7,4 @@
 1. `firebase deploy` 
 1. `firebase open` 
 
-For more details [click here](https://alligator.io/angular/deploying-angular-app-to-firebase/)
+For more detailed instructions on how to deploy on firebase [click here](https://alligator.io/angular/deploying-angular-app-to-firebase/)
