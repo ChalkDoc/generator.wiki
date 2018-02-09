@@ -1,14 +1,11 @@
 * [Setup and Installation](https://github.com/ChalkDoc/generator/wiki/Setup-and-Installation)
-* [Methods in equation.component.ts](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/equation/equation.component.ts#L21)
-* [Methods in generator.service.ts](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.ts#L14)[create an anchor](#generator-service)
-
-
-* [Specs for generator service](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.spec.ts#L6)
-
-[GENERATOR.SERVICE.TS](#generator)
+* [Equation Component](#equation-component)
+* [Methods in Generator Service](#generator)
+[GUPPY-INPUT COMPONENT ](#GUPPY-INPUT)
+[Utilities Component](#utilities)
 ---------------------
 
-
+GENERATOR.SERVICE <a name='generator'></a>
 
 generatePermutationsByRandom
 
@@ -120,7 +117,7 @@ generatePermutationsByRandom
 
 
 
-EQUATION.COMPONENT.TS
+EQUATION COMPONENT<a name='equation-component'></a>
 
 onSubmit
 
@@ -157,7 +154,7 @@ Returns
 
 
 
-GUPPY-INPUT.COMPONENT.TS
+GUPPY-INPUT COMPONENT <a name='GUPPY-INPUT'></a>
 
 ngOnInit
 
@@ -186,7 +183,7 @@ output
 Description
 The output method retrieves the contents of the guppy box after the proceed button is clicked. It creates an instance of a variable object for each variable input and then pushes it into the guppyVariables array.
 
-UTILITIES.TS
+UTILITIES <a name='UTILITIES'></a>
 
 createKnownValuesObject
 
@@ -555,4 +552,3 @@ See Also:
  generatePermutationsByRandom - generator.service
 
 Example
-GENERATOR.SERVICE.TS<a name='generator'></a>
