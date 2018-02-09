@@ -5,9 +5,10 @@
 
 * [Specs for generator service](https://github.com/ChalkDoc/generator/blob/0907345cf85b45a8a6a3f45cd54603ff0f66457a/src/app/services/generator.service.spec.ts#L6)
 
+[GENERATOR.SERVICE.TS](#generator-service)
 ---------------------
 
-(GENERATOR.SERVICE.TS)[#generator-service]
+GENERATOR.SERVICE.TS<a name='generator'></a>
 
 generatePermutationsByRandom
 
