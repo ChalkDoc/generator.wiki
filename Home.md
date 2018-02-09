@@ -9,7 +9,7 @@
 
 ## GENERATOR.SERVICE 
 
-#### generatePermutationsByRandom
+#### generatePermutationsByRandom[]()
 
 Description
 The generatePermutationsByRandom method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path generates a list of randomly generated permutations possible solution sets the given equation.
