@@ -470,7 +470,8 @@ Variable[ variable objects ], number of problems
 Returns
 number
 Decimal value between 0 and 1
-|    Parameters    |    Variable[ variable objects ], number of problems      |  | 
+
+|    Parameters    |    Variable[ variable objects ]      | number of problems | 
 | ------------- |-------------| -----| 
 |   Returns   |number |  Decimal value between 0 and 1| 
 
