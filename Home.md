@@ -7,7 +7,7 @@
 
 ---------------------
 
-GENERATOR.SERVICE.TS(#generator-service)
+GENERATOR.SERVICE.TS[#generator-service]
 
 generatePermutationsByRandom
 
