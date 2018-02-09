@@ -1,13 +1,13 @@
 * [Setup and Installation](https://github.com/ChalkDoc/generator/wiki/Setup-and-Installation)
-* [Equation Component](#equation-component)
-* [Methods in Generator Service](#generator)
-* [GUPPY-INPUT COMPONENT ](#GUPPY-INPUT)
-* [Utilities Component](#utilities)
+* [Equation Component Methods](#equation-component)
+* [Generator Service Methods](#generator)
+* [Guppy Input Component Methods](#GUPPY-INPUT)
+* [Utilities Component Methods](#utilities)
 ---------------------
 
 <a name='generator'></a>
 
-GENERATOR.SERVICE 
+##GENERATOR.SERVICE 
 
 generatePermutationsByRandom
 
@@ -118,7 +118,7 @@ generatePermutationsByRandom
 
 <a name='equation-component'></a>
 
-EQUATION COMPONENT
+##EQUATION COMPONENT
 
 onSubmit
 
@@ -155,7 +155,7 @@ Returns
 
  <a name='GUPPY-INPUT'></a>
 
-GUPPY-INPUT COMPONENT
+##GUPPY-INPUT COMPONENT
 
 ngOnInit
 
@@ -186,7 +186,7 @@ The output method retrieves the contents of the guppy box after the proceed butt
 
 <a name='utilities'></a>
 
-UTILITIES 
+##UTILITIES 
 
 createKnownValuesObject
 
