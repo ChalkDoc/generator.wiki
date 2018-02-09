@@ -396,6 +396,7 @@ A nested array of arrays of known variable value sets
 Returns
 Array: number []
 Pulled known variable value set
+
 |    Parameters    |   Array: any[]       | A nested array of arrays of known variable value sets |
 | ------------- |-------------| -----| 
 |   Returns   | Array: number [ ]| Pulled known variable value set |
