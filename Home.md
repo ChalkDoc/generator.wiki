@@ -324,6 +324,7 @@ An Array of Variables objects
 Returns
  Array [ [  ] ]
 An Array arrays of known variables
+
 |     Parameters   |   variables: Variable[ ]     | An Array of Variables objects | 
 | ------------- |-------------| -----| 
 |  Returns    | Array [ [  ] ] | An Array arrays of known variables | 
