@@ -1,11 +1,13 @@
 * [Setup and Installation](https://github.com/ChalkDoc/generator/wiki/Setup-and-Installation)
 * [Equation Component](#equation-component)
 * [Methods in Generator Service](#generator)
-[GUPPY-INPUT COMPONENT ](#GUPPY-INPUT)
-[Utilities Component](#utilities)
+* [GUPPY-INPUT COMPONENT ](#GUPPY-INPUT)
+* [Utilities Component](#utilities)
 ---------------------
 
-GENERATOR.SERVICE <a name='generator'></a>
+<a name='generator'></a>
+
+GENERATOR.SERVICE 
 
 generatePermutationsByRandom
 
@@ -114,10 +116,9 @@ See Also:
 generatePermutationsFromList
 generatePermutationsByRandom
 
+<a name='equation-component'></a>
 
-
-
-EQUATION COMPONENT<a name='equation-component'></a>
+EQUATION COMPONENT
 
 onSubmit
 
@@ -152,9 +153,9 @@ Returns
 |      |  | |
 |      |  | |
 
+ <a name='GUPPY-INPUT'></a>
 
-
-GUPPY-INPUT COMPONENT <a name='GUPPY-INPUT'></a>
+GUPPY-INPUT COMPONENT
 
 ngOnInit
 
@@ -183,7 +184,9 @@ output
 Description
 The output method retrieves the contents of the guppy box after the proceed button is clicked. It creates an instance of a variable object for each variable input and then pushes it into the guppyVariables array.
 
-UTILITIES <a name='UTILITIES'></a>
+<a name='utilities'></a>
+
+UTILITIES 
 
 createKnownValuesObject
 
