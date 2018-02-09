@@ -11,11 +11,12 @@
 
 #### [generatePermutationsByRandom]()
 
-Description
+*Description*
 The generatePermutationsByRandom method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path generates a list of randomly generated permutations possible solution sets the given equation.
-Syntax
 
-Parameters
+*Syntax*
+
+*Parameters*
 variables: Variable[] 
 Array of Variable Objects entered by the user.
 
@@ -36,7 +37,7 @@ An array of possible solution sets.
 |      |equation: string  |String of the equation set by user. |
 |  Returns    | [ ] | An array of possible solution sets.|
 
-See Also: 
+*See Also*: 
 
 simplifyEquation
 genRandomPermutation
@@ -47,13 +48,13 @@ isVariableInArray
 
 #### [generatePermutationsFromList]()
 
-Description
+*Description*
 The generatePermutationsFromList method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path makes a list of all possible permutations for the given equation. Returns a valid solution set for the given equation.
 
 
-Syntax
+*Syntax*
 
-Parameters
+*Parameters*
 Variables: Variable[ ]
 Array of given variables (objects)
 
