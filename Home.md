@@ -11,12 +11,12 @@
 
 #### [generatePermutationsByRandom]()
 
-*Description*
+**Description**
 The generatePermutationsByRandom method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path generates a list of randomly generated permutations possible solution sets the given equation.
 
-*Syntax*
+**Syntax**
 
-*Parameters*
+**Parameters**
 variables: Variable[] 
 Array of Variable Objects entered by the user.
 
@@ -37,7 +37,7 @@ An array of possible solution sets.
 |      |equation: string  |String of the equation set by user. |
 |  Returns    | [ ] | An array of possible solution sets.|
 
-*See Also*: 
+**See Also**: 
 
 simplifyEquation
 genRandomPermutation
@@ -48,13 +48,13 @@ isVariableInArray
 
 #### [generatePermutationsFromList]()
 
-*Description*
+**Description**
 The generatePermutationsFromList method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path makes a list of all possible permutations for the given equation. Returns a valid solution set for the given equation.
 
 
-*Syntax*
+**Syntax**
 
-*Parameters*
+**Parameters**
 Variables: Variable[ ]
 Array of given variables (objects)
 
@@ -86,13 +86,13 @@ meetsUnknownVariableSpecification
 
 #### [solverDecisionTree]()
 
-Description
+**Description**
 The solverDecisionTree is the main method that returns results for the user. Using collision risk, it chooses from one of two paths: generatePermutationsFromList or generatePermutationsByRandom. Returns valid solution set for the given problem.
 
 
-Syntax
+**Syntax**
 
-Parameters
+**Parameters**
 Variables: Variable[ ]
 Array of given variables (objects)
 
@@ -113,7 +113,7 @@ Valid solution set for given equation
 |      | equation: string  |Equation entered by user |
 |  Returns    | Result[ [ ] ] | Valid solution set for given equation|
 
-See Also: 
+**See Also**: 
 generatePermutationsFromList
 generatePermutationsByRandom
 
@@ -123,10 +123,10 @@ generatePermutationsByRandom
 
 #### [onSubmit]()
 
-Description
+**Description**
 The onSubmit method is what is executed after the user submits the variables form. The method first updates the variables array with the data that was obtained from the form. Then it called the switchParameterToSolve method to move the variable that the user wants to solve for to the end of the variables array. Finally the solverDecisionTree method and assigned to the result constant. Result is the valid solution set for the given equation.
 
-See Also: 
+**See Also**: 
 Lodash .delay
 switchParameterToSolve
 solverDecisionTree
@@ -136,11 +136,11 @@ Example
 
 #### [switchParameterToSolve]()
 
-Description
+**Description**
 The switchParameterToSolve method takes the variables array and moves the variable to solve for to the end of the array.
 
 
-Syntax
+**Syntax**
 
 Parameters
 Variables: Variable[ ]
@@ -160,7 +160,7 @@ Returns
 
 #### [output]()
 
-Description
+**Description**
 The output method retrieves the contents of the guppy box after the proceed button is clicked. It creates an instance of a variable object for each variable input and then pushes it into the guppyVariables array.
 
 <a name='utilities'></a>
@@ -169,12 +169,11 @@ The output method retrieves the contents of the guppy box after the proceed butt
 
 #### [createKnownValuesObject]()
 
-Description
+**Description**
 The createKnownValuesObject method takes an array of numbers and Variable array and converts to a variable object.
 
-Syntax
+**Syntax**
 
-Description
 Parameters
 randomSet: number[ ]
 A random set from pullRandomValue
@@ -194,10 +193,10 @@ An object of known variables
 
 #### [solveForUnknownVariable]()
 
-Description
+**Description**
 The solveForVariable method solves the equation/expression using the nerdamer math  library by taking array of numbers, the simplified algebric equation and the variable array. KnownVariables are plugged into the equation/expression 
 
-Syntax
+**Syntax**
 
 Parameters
 randomSet: number[ ] 
@@ -219,16 +218,16 @@ An array with one element  - the unknown variable as a string
 |      | variables: Variable[ ] | The Array of all Variable objects|
 |   Returns   | String [ ] |An array with one element  - the unknown variable as a string |
 
-See Also: 
+**See Also**: 
 createKnownValuesObject
 Example
 
 #### [simplifyEquation]()
 
-Description
+**Description**
 The simplifyEquation method solves the equation entered by the user for the unknownVariable in terms of the knownVariables.
 
-Syntax
+**Syntax**
 
 DataType
 Description
@@ -251,26 +250,26 @@ The equation represented as the unknownVariable in terms of the knownVariables.
 
 #### [calculateDecimalPlaces]()
 
-Description
+**Description**
 The calculateDecimalPlaces method  takes a number( or a string of a number) and returns the number of decimal places the input number contains.  If the input number was an integer like 10, the method would return 0.  If the input was a decimal string like “4.09087”, the returned value should be 5.  
 
 Role: helper method
-Syntax
+**Syntax**
 
 | Parameters | Number or String  ex. 4.9 or “4.9”    |A number or a string of a number
 | ------------- |-------------| -----|
 |Returns| number| An integer representing the number of decimal places the input contains. |
 
-See Also: 
+**See Also**: 
 meetsUnknownVariableSpecification - utilities.ts
 
 #### [getRangeValues]()
 
-Description
+**Description**
 The method getRangeValues is a helper method used by the generatePermutations that aids in the generation of the permutations table.  The generatePermutations method relies upon getRangeValues to create an array of integer values that are between the min and max for the first knownVariable.
 
 
-Syntax
+**Syntax**
 
 |        |          |   |    |   |   |  Designation  |
 | ------------- |-------------| -----|-------------|-------------|-------------|-------------|
@@ -280,17 +279,17 @@ Syntax
 
 The array returned by the following parameters is: [ 2, 3, 4 ]
 
-See Also: 
+**See Also**: 
 Lodash .round
 
 #### [generatePermutations]()
 
-Description
+**Description**
 The generatePermutations method takes the given parameters entered by the user and generates all the permutations of possible solution sets that are within the specified min  and max for each variable.
 
 The permutations that this method generates will be validated as actual solutions later later on against the equation.  If this doesn’t make sense right now, thats ok.  Look below for a grounded, concrete example. You can think of this method as returning a table of all combinations of integers you could possibly create with the parameters entered by the user. 
 
-Syntax
+**Syntax**
 
 Parameters
 variables: Variable[ ]
@@ -303,7 +302,7 @@ An Array arrays of known variables
 | ------------- |-------------| -----| 
 |  Returns    | Array [ [  ] ] | An Array arrays of known variables | 
 
-Example
+**Example**
 
 Equation:
 x + y = z
@@ -321,15 +320,15 @@ Returns:
 [ 4, 4 ], [ 4, 5 ], [ 4, 6 ], [ 4, 7 ], [ 4, 8 ]
 ]
 
-See Also: 
+**See Also**: 
 getRangeValues
 
 #### [meetsUnknownVariableSpecification]()
 
-Description
+**Description**
 Takes a possible value for the unknown variable(variable to solve for) and returns a boolean if the value meet the parameters on the unknown variable.
 
-Syntax
+**Syntax**
 
 Parameters
 currentValue: number
@@ -347,7 +346,7 @@ False: if value does not meet unknown variable parameters
 |      | unknownVariable: Variable| Unknown variable object | 
 |    Returns  | True: if value meets unknown variable parameters| False: if value does not meet unknown variable parameters | 
 
-See Also: 
+**See Also**: 
 calculateDecimalPlaces()
 Lodash
 _.isInteger
@@ -355,11 +354,11 @@ _.inRange
 
 #### [pullRandomValue]()
 
-Description
+**Description**
 Grabs a random value set from an array of value sets, removing it from the array
 
 
-Syntax
+**Syntax**
 
 Parameters
 Array: any[]
@@ -373,7 +372,6 @@ Pulled known variable value set
 |   Returns   | Array: number [ ]| Pulled known variable value set |
 
 
-See Also: 
 
 |Example| |
 | ------------- |-------------|
@@ -384,11 +382,11 @@ See Also:
 
 #### [getValueTotal]()
 
-Description
+**Description**
 Takes the min, max, and decPoint of a variable object and returns the total number of values within min and max range includes decimal points
 
 
-Syntax
+**Syntax**
 
 Parameters
 Variable: variable object
@@ -403,10 +401,10 @@ Total number of values within object’s range
 
 #### [getVariablesValuesTotal]()
 
-Description
+**Description**
 Takes the min, max, and decPoint of all variable objects and returns the total number of values within min and max range includes decimal points
 
-Syntax
+**Syntax**
 
 Parameters
 Variable: Variable[ ]
@@ -419,7 +417,7 @@ Total number of values within object’s range
 | ------------- |-------------| -----| 
 |  Returns    | number | Total number of values within object’s range | 
 
-See Also: 
+**See Also**: 
 getValueTotal
 
 Example
@@ -444,10 +442,10 @@ Decimal value between 0 and 1
 
 #### [genRandomPermutation]()
 
-Description
+**Description**
 Sentence Describing what the function does 
 
-Syntax
+**Syntax**
 
 Parameters
 
@@ -461,11 +459,11 @@ Returns
 
 #### [getRandomValue]()
 
-Description
+**Description**
 The getRandomValue method takes a variable object and returns number between the min and max value for that variable. This method is used to generate a valid random for each variable.  These values are used to generate a possible permutation that will later be validated against the equation entered by the user.
 
 
-Syntax
+**Syntax**
 
 Parameters
 variable:  Variable
@@ -479,16 +477,16 @@ A number within the range variable.min to variable.max
 |     Returns |number | A number within the range variable.min to variable.max | 
 
 
-See Also: 
+**See Also**: 
 _.random - Lodash
 genRandomPermutation - utilities.ts
 
 #### [isVariableInArray]()
 
-Description
+**Description**
 The isVariableInArray method is a helper method used in the generatePermutationsByRandom method( generator.service ) to checks if a permutation has already been generated. Imagine that the provided parameters and equation only have three perumutations,, but the user ask for 20 problems.  Instead of returning duplicates, the three permutations are generated, that’s it.
 
-Syntax
+**Syntax**
 
 Parameters
 Number[ ]
@@ -506,6 +504,6 @@ False indicates a novel permutation, True indicates permutation has been generat
 |      |existingValues: any[ ] | An array of previously generated permutations  |
 |    Returns  |boolean |  False indicates a novel permutation, True indicates permutation has been generated before |
 
-See Also: 
+**See Also**: 
  generatePermutationsByRandom - generator.service
 
