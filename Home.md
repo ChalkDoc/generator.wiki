@@ -328,16 +328,12 @@ The calculateDecimalPlaces method  takes a number( or a string of a number) and 
 Role: helper method
 Syntax
 
-Parameters
-Number || string  ex. 4.9 or “4.9”
-A number or a string of a number
-Returns
-number
-An integer representing the number of decimal places the input contains.
-
-|    Parameters    |   Number || string  ex. 4.9 or “4.9”       |   |A number or a string of a number
+| Parameters | Number or String  ex. 4.9 or “4.9”    |A number or a string of a number
 | ------------- |-------------| -----|
-|   Returns   | number| An integer representing the number of decimal places the input contains. |
+|Returns| number| An integer representing the number of decimal places the input contains. |
+
+
+
 See Also: 
 meetsUnknownVariableSpecification - utilities.ts
 
@@ -349,44 +345,6 @@ The method getRangeValues is a helper method used by the generatePermutations th
 
 Syntax
 
-Equation:
-x + y = z
-
-
-variable
-DecPoint
-min
-max
-Variable Designation
-Number Of Problems:
-2
-
-
-x
-0
-2
-4
-known
-Solve for:
-y
-
-
-y
-0
-3
-6
-unknown
-
-
-
-
-
-
-z
-0
-4
-8
-known
 |        |          |   |    |   |   |  Designation  |
 | ------------- |-------------| -----|-------------|-------------|-------------|-------------|
 |  Number Of Problems:    |2 | x | 0 | 2 | 4| known |
@@ -424,43 +382,6 @@ Example
 
 Equation:
 x + y = z
-
-
-variable
-DecPoint
-min
-max
-Variable Designation
-Number Of Problems:
-2
-
-
-x
-0
-2
-4
-known
-Solve for:
-y
-
-
-y
-0
-3
-6
-unknown
-
-
-
-
-
-
-
-z
-0
-4
-8
-known
 
 |        |          |   |    |   |   |  Designation  |
 | ------------- |-------------| -----|-------------|-------------|-------------|-------------|
@@ -537,10 +458,11 @@ Pulled known variable value set
 
 See Also: 
 
-Example
-Input : [[1,2], [5,7], [8,2], [3,9]]
-Output: [5,7]
-Array input: [[1,2], [8,2], [3,9]]
+|Example| |
+| ------------- |-------------|
+|Input : |[ [1,2], [5,7], [8,2], [3,9] ]|
+|Output: |[5,7]|
+|Array input: |[ [1,2], [8,2], [3,9] ]|
 
 
 getValueTotal
@@ -559,7 +481,7 @@ number
 Total number of values within object’s range
 |     Parameters   |    Variable: variable object      | The min, max, and decPoint for variable object  |
 | ------------- |-------------| -----| 
-|      | |  | 
+|   Returns   | number| Total number of values within object’s range | 
 
 
 See Also: 
@@ -603,13 +525,13 @@ Returns a decimal value between 0 and 1 that represents the likelihood of repeat
 Syntax
 
 Parameters
-Variable[ variable objects], number of problems
+Variable[ variable objects ], number of problems
 
 
 Returns
 number
 Decimal value between 0 and 1
-|    Parameters    |    Variable[ variable objects], number of problems      |  | 
+|    Parameters    |    Variable[ variable objects ], number of problems      |  | 
 | ------------- |-------------| -----| 
 |   Returns   |number |  Decimal value between 0 and 1| 
 
@@ -631,25 +553,7 @@ Syntax
 Parameters
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Returns
-
-
-
-
 
 |        |          |  | |
 | ------------- |-------------| -----| -------------|
@@ -659,7 +563,6 @@ Returns
 See Also: 
 
 Example
-
 
 getRandomValue
 
@@ -678,8 +581,7 @@ A number within the range variable.min to variable.max
 |    Parameters    |    variable:  Variable      |  An object with many properties including: min, max, name and decPoint | 
 | ------------- |-------------| -----| 
 |     Returns |number | A number within the range variable.min to variable.max | 
-|      | |  | |
-|      | |  | |
+
 
 See Also: 
 _.random - Lodash
@@ -718,34 +620,3 @@ See Also:
  generatePermutationsByRandom - generator.service
 
 Example
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
