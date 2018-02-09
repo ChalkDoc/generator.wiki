@@ -45,7 +45,7 @@ meetsUnknownVariableSpecification
 isVariableInArray
 
 
-#### generatePermutationsFromList
+#### [generatePermutationsFromList]()
 
 Description
 The generatePermutationsFromList method is one of the two main paths of the program, chosen from the collision risk likelihood in solverDecisionTree. This path makes a list of all possible permutations for the given equation. Returns a valid solution set for the given equation.
@@ -83,7 +83,7 @@ solveForUnknownVariable
 meetsUnknownVariableSpecification
 
 
-#### solverDecisionTree
+#### [solverDecisionTree]()
 
 Description
 The solverDecisionTree is the main method that returns results for the user. Using collision risk, it chooses from one of two paths: generatePermutationsFromList or generatePermutationsByRandom. Returns valid solution set for the given problem.
@@ -120,7 +120,7 @@ generatePermutationsByRandom
 
 ## EQUATION COMPONENT
 
-#### onSubmit
+#### [onSubmit]()
 
 Description
 The onSubmit method is what is executed after the user submits the variables form. The method first updates the variables array with the data that was obtained from the form. Then it called the switchParameterToSolve method to move the variable that the user wants to solve for to the end of the variables array. Finally the solverDecisionTree method and assigned to the result constant. Result is the valid solution set for the given equation.
@@ -133,7 +133,7 @@ Example
 
 
 
-#### switchParameterToSolve
+#### [switchParameterToSolve]()
 
 Description
 The switchParameterToSolve method takes the variables array and moves the variable to solve for to the end of the array.
@@ -157,7 +157,7 @@ Returns
 
 ## GUPPY-INPUT COMPONENT
 
-#### output
+#### [output]()
 
 Description
 The output method retrieves the contents of the guppy box after the proceed button is clicked. It creates an instance of a variable object for each variable input and then pushes it into the guppyVariables array.
@@ -166,7 +166,7 @@ The output method retrieves the contents of the guppy box after the proceed butt
 
 ## UTILITIES 
 
-#### createKnownValuesObject
+#### [createKnownValuesObject]()
 
 Description
 The createKnownValuesObject method takes an array of numbers and Variable array and converts to a variable object.
@@ -191,7 +191,7 @@ An object of known variables
 |   Returns   | object | An object of known variables |
 
 
-#### solveForUnknownVariable
+#### [solveForUnknownVariable]()
 
 Description
 The solveForVariable method solves the equation/expression using the nerdamer math  library by taking array of numbers, the simplified algebric equation and the variable array. KnownVariables are plugged into the equation/expression 
@@ -222,7 +222,7 @@ See Also:
 createKnownValuesObject
 Example
 
-#### simplifyEquation
+#### [simplifyEquation]()
 
 Description
 The simplifyEquation method solves the equation entered by the user for the unknownVariable in terms of the knownVariables.
@@ -248,7 +248,7 @@ The equation represented as the unknownVariable in terms of the knownVariables.
 |      | variableToSolve: string  |The variable to solve for( the unknownVariable ).  |
 |   Returns   | simplifiedEquation: string | The equation represented as the unknownVariable in terms of the knownVariables. |
 
-#### calculateDecimalPlaces
+#### [calculateDecimalPlaces]()
 
 Description
 The calculateDecimalPlaces method  takes a number( or a string of a number) and returns the number of decimal places the input number contains.  If the input number was an integer like 10, the method would return 0.  If the input was a decimal string like “4.09087”, the returned value should be 5.  
@@ -263,7 +263,7 @@ Syntax
 See Also: 
 meetsUnknownVariableSpecification - utilities.ts
 
-#### getRangeValues
+#### [getRangeValues]()
 
 Description
 The method getRangeValues is a helper method used by the generatePermutations that aids in the generation of the permutations table.  The generatePermutations method relies upon getRangeValues to create an array of integer values that are between the min and max for the first knownVariable.
@@ -282,7 +282,7 @@ The array returned by the following parameters is: [ 2, 3, 4 ]
 See Also: 
 Lodash .round
 
-#### generatePermutations
+#### [generatePermutations]()
 
 Description
 The generatePermutations method takes the given parameters entered by the user and generates all the permutations of possible solution sets that are within the specified min  and max for each variable.
@@ -323,7 +323,7 @@ Returns:
 See Also: 
 getRangeValues
 
-#### meetsUnknownVariableSpecification
+#### [meetsUnknownVariableSpecification]()
 
 Description
 Takes a possible value for the unknown variable(variable to solve for) and returns a boolean if the value meet the parameters on the unknown variable.
@@ -352,7 +352,7 @@ Lodash
 _.isInteger
 _.inRange
 
-#### pullRandomValue
+#### [pullRandomValue]()
 
 Description
 Grabs a random value set from an array of value sets, removing it from the array
@@ -381,7 +381,7 @@ See Also:
 |Array input: |[ [1,2], [8,2], [3,9] ]|
 
 
-#### getValueTotal
+#### [getValueTotal]()
 
 Description
 Takes the min, max, and decPoint of a variable object and returns the total number of values within min and max range includes decimal points
@@ -400,7 +400,7 @@ Total number of values within object’s range
 | ------------- |-------------| -----| 
 |   Returns   | number| Total number of values within object’s range | 
 
-#### getVariablesValuesTotal
+#### [getVariablesValuesTotal]()
 
 Description
 Takes the min, max, and decPoint of all variable objects and returns the total number of values within min and max range includes decimal points
@@ -441,7 +441,7 @@ Decimal value between 0 and 1
 | ------------- |-------------| -----| 
 |   Returns   |number |  Decimal value between 0 and 1| 
 
-#### genRandomPermutation
+#### [genRandomPermutation]()
 
 Description
 Sentence Describing what the function does 
@@ -458,7 +458,7 @@ Returns
 |      | |  | |
 |      | |  | |
 
-#### getRandomValue
+#### [getRandomValue]()
 
 Description
 The getRandomValue method takes a variable object and returns number between the min and max value for that variable. This method is used to generate a valid random for each variable.  These values are used to generate a possible permutation that will later be validated against the equation entered by the user.
@@ -482,7 +482,7 @@ See Also:
 _.random - Lodash
 genRandomPermutation - utilities.ts
 
-#### isVariableInArray
+#### [isVariableInArray]()
 
 Description
 The isVariableInArray method is a helper method used in the generatePermutationsByRandom method( generator.service ) to checks if a permutation has already been generated. Imagine that the provided parameters and equation only have three perumutations,, but the user ask for 20 problems.  Instead of returning duplicates, the three permutations are generated, that’s it.
