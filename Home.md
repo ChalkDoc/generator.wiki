@@ -544,7 +544,7 @@ boolean
 False indicates a novel permutation, True indicates permutation has been generated before
 
 |     Parameters   |    Number[ ]      | A randomly generated permutation.  | 
-| ------------- |-------------| -----| -------------|
+| ------------- |-------------| -----| 
 |      |existingValues: any[ ] | An array of previously generated permutations  |
 |    Returns  |boolean |  False indicates a novel permutation, True indicates permutation has been generated before |
 
