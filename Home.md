@@ -7,7 +7,7 @@
 
 <a name='generator'></a>
 
-##GENERATOR.SERVICE 
+## GENERATOR.SERVICE 
 
 generatePermutationsByRandom
 
@@ -118,7 +118,7 @@ generatePermutationsByRandom
 
 <a name='equation-component'></a>
 
-##EQUATION COMPONENT
+## EQUATION COMPONENT
 
 onSubmit
 
@@ -155,7 +155,7 @@ Returns
 
  <a name='GUPPY-INPUT'></a>
 
-##GUPPY-INPUT COMPONENT
+## GUPPY-INPUT COMPONENT
 
 ngOnInit
 
@@ -186,7 +186,7 @@ The output method retrieves the contents of the guppy box after the proceed butt
 
 <a name='utilities'></a>
 
-##UTILITIES 
+## UTILITIES 
 
 createKnownValuesObject
 
