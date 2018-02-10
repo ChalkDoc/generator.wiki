@@ -39,11 +39,11 @@ An array of possible solution sets.
 
 **See Also**: 
 
-simplifyEquation
-genRandomPermutation
-solveForUnknownVariable
-meetsUnknownVariableSpecification
-isVariableInArray
+* simplifyEquation
+* genRandomPermutation
+* solveForUnknownVariable
+* meetsUnknownVariableSpecification
+* isVariableInArray
 
 
 #### [generatePermutationsFromList]()
@@ -55,8 +55,8 @@ The generatePermutationsFromList method is one of the two main paths of the prog
 **Syntax**
 
 **Parameters**
-Variables: Variable[ ]
-Array of given variables (objects)
+* Variables: Variable[ ]
+* Array of given variables (objects)
 
 
 numberOfProblems: number
@@ -75,13 +75,14 @@ Valid solution set for given equation
 |      | equation: string  |Equation entered by user |
 |  Returns    | Result[ [ ] ] | Valid solution set for given equation|
 
-See Also: 
-Generate permutations
-Lodash .last
-simplifyEquation
-pullRandomValue
-solveForUnknownVariable
-meetsUnknownVariableSpecification
+**See Also**: 
+
+* Generate permutations
+* [Lodash _.last](https://lodash.com/docs/4.17.5#last)
+* simplifyEquation
+* pullRandomValue
+* solveForUnknownVariable
+* meetsUnknownVariableSpecification
 
 
 #### [solverDecisionTree]()
@@ -113,9 +114,10 @@ Valid solution set for given equation
 |      | equation: string  |Equation entered by user |
 |  Returns    | Result[ [ ] ] | Valid solution set for given equation|
 
-**See Also**: 
-generatePermutationsFromList
-generatePermutationsByRandom
+**See Also**:
+ 
+* generatePermutationsFromList
+* generatePermutationsByRandom
 
 <a name='equation-component'></a>
 
@@ -127,10 +129,10 @@ generatePermutationsByRandom
 The onSubmit method is what is executed after the user submits the variables form. The method first updates the variables array with the data that was obtained from the form. Then it called the switchParameterToSolve method to move the variable that the user wants to solve for to the end of the variables array. Finally the solverDecisionTree method and assigned to the result constant. Result is the valid solution set for the given equation.
 
 **See Also**: 
-Lodash .delay
-switchParameterToSolve
-solverDecisionTree
-Example
+
+* [Lodash .delay](https://lodash.com/docs/4.17.5#delay)
+* switchParameterToSolve
+* solverDecisionTree
 
 
 
@@ -212,8 +214,9 @@ An array with one element  - the unknown variable as a string
 |   Returns   | String [ ] |An array with one element  - the unknown variable as a string |
 
 **See Also**: 
-createKnownValuesObject
-Example
+
+* createKnownValuesObject
+
 
 #### [simplifyEquation]()
 
@@ -254,7 +257,8 @@ Role: helper method
 |Returns| number| An integer representing the number of decimal places the input contains. |
 
 **See Also**: 
-meetsUnknownVariableSpecification - utilities.ts
+
+* meetsUnknownVariableSpecification - utilities.ts
 
 #### [getRangeValues]()
 
@@ -273,7 +277,8 @@ The method getRangeValues is a helper method used by the generatePermutations th
 The array returned by the following parameters is: [ 2, 3, 4 ]
 
 **See Also**: 
-Lodash .round
+
+* [Lodash .round](https://lodash.com/docs/4.17.5#round)
 
 #### [generatePermutations]()
 
@@ -314,7 +319,8 @@ Returns:
 ]
 
 **See Also**: 
-getRangeValues
+
+* getRangeValues
 
 #### [meetsUnknownVariableSpecification]()
 
@@ -340,10 +346,11 @@ False: if value does not meet unknown variable parameters
 |    Returns  | True: if value meets unknown variable parameters| False: if value does not meet unknown variable parameters | 
 
 **See Also**: 
-calculateDecimalPlaces()
-Lodash
-_.isInteger
-_.inRange
+
+* calculateDecimalPlaces()
+* Lodash
+[_.isInteger](https://lodash.com/docs/4.17.5#isInteger)
+[_.inRange](https://lodash.com/docs/4.17.5#inRange)
 
 #### [pullRandomValue]()
 
@@ -411,9 +418,10 @@ Total number of values within object’s range
 |  Returns    | number | Total number of values within object’s range | 
 
 **See Also**: 
-getValueTotal
 
-Example
+* getValueTotal
+
+
 
 getCollisionRisk
 
@@ -465,8 +473,9 @@ A number within the range variable.min to variable.max
 
 
 **See Also**: 
-[_.random - Lodash](https://lodash.com/docs/4.17.5#random)
-genRandomPermutation - utilities.ts
+
+* [_.random - Lodash](https://lodash.com/docs/4.17.5#random)
+* genRandomPermutation - utilities.ts
 
 #### [isVariableInArray]()
 
@@ -492,5 +501,6 @@ False indicates a novel permutation, True indicates permutation has been generat
 |    Returns  |boolean |  False indicates a novel permutation, True indicates permutation has been generated before |
 
 **See Also**: 
- generatePermutationsByRandom - generator.service
+
+* generatePermutationsByRandom - generator.service
 
