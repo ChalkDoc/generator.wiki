@@ -146,13 +146,6 @@ Parameters
 Variables: Variable[ ]
 Array of given variables (objects)
 
-Returns
-
-|        |          |  |
-| ------------- |-------------| -----|
-|      | |  |
-|      |  | |
-|      |  | |
 
  <a name='GUPPY-INPUT'></a>
 
@@ -443,19 +436,13 @@ Decimal value between 0 and 1
 #### [genRandomPermutation]()
 
 **Description**
-Sentence Describing what the function does 
+The helper method genRandomPermutation generates a random possible solution set that is within the bounds of the parameters for each Variable. 
 
 **Syntax**
 
-Parameters
-
-Returns
-
-|        |          |  | |
+|    Parameters    |   Variable: variable object       |  | |
 | ------------- |-------------| -----| -------------|
-|      | |  | |
-|      | |  | |
-|      | |  | |
+| Returns  | number [ ] |possible solution set  |ex. [ 2, 4, 5 ]  |
 
 #### [getRandomValue]()
 
@@ -478,7 +465,7 @@ A number within the range variable.min to variable.max
 
 
 **See Also**: 
-_.random - Lodash
+[_.random - Lodash](https://lodash.com/docs/4.17.5#random)
 genRandomPermutation - utilities.ts
 
 #### [isVariableInArray]()
