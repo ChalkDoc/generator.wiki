@@ -3,6 +3,7 @@
 * [Generator Service Methods](#generator)
 * [Guppy Input Component Methods](#GUPPY-INPUT)
 * [Utilities Component Methods](#utilities)
+* [Method flow diagrams]()
 ---------------------
 
 <a name='generator'></a>
