@@ -323,6 +323,57 @@ Returns:
 
 * getRangeValues
 
+#### [multiZeroCheck]()
+
+**Description**
+This function takes as argument the permutation array and the known variables. The logic tests if there is any Zero present in the answer array or not for the known variables. If the AllowZero box is unchecked for any of the known variables, then we reject the Zero for that particular variable in the permutation array. Thus the solution is without Zero.
+
+**Syntax**
+Parameters
+permutation: number[]
+The current permutation values of the equation excluding the variable to solve for.
+
+variables: Variable[]
+Use Input Variables with user requirements including allowZero Function
+
+Returns
+True: if value meets unknown variable parameters of zero requirements
+False: if value does not meet unknown variable parameters of zero requirements
+
+|   Parameters  |  currentValue: number        | Current possible value for unknown variable | 
+| ------------- |-------------| -----|
+|      | knownVariable: Variable| Known variable object | 
+|    Returns  | True: if value meets known variable zero conditions| False: if value does not meet known variable zero conditions| 
+
+**See Also**: 
+
+* allowZero
+
+
+#### [singleZeroCheck]()
+
+**Description**
+This function takes as argument the answer array and the unknown variable. The logic tests if there is any Zero present in the answer array or not for the unknown variable. If the AllowZero box is un checked then we reject the Zero in the answer array. Thus the solution is without Zero.
+
+**Syntax**
+Parameters
+permutation: number[]
+The current permutation values of the equation excluding
+variables: Variable[]
+
+Returns
+True: if value meets unknown variable parameters of zero requirements
+False: if value does not meet unknown variable parameters of zero requirements
+
+|   Parameters  |  currentValue: number        | Current possible value for unknown variable | 
+| ------------- |-------------| -----|
+|      | unknownVariable: Variable| Unknown variable object | 
+|    Returns  | True: if value meets unknown variable zero conditions| False: if value does not meet unknown variable zero conditions| 
+
+**See Also**: 
+
+* allowZero
+
 #### [meetsUnknownVariableSpecification]()
 
 **Description**
