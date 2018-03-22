@@ -1,1 +1,1 @@
-generator
+_generator.chalkdoc.com_
