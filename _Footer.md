@@ -1,1 +1,1 @@
-_generator.chalkdoc.com_
+_[generator.chalkdoc.com](generator.chalkdoc.com)_
